@@ -1,0 +1,133 @@
+@font-face {
+    font-family: "Rejeki Barokah";
+    src: url("../../fonts/Rejeki Barokah-Regular.otf") format("opentype");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+html {
+    font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    background-color: rgb(255, 167, 85);
+}
+
+h1 {
+    font-family: "Rejeki Barokah", serif;
+    font-size: 100px;
+    margin: 0;
+    text-shadow: 2px 2px 2px rgb(65, 65, 65);
+    color: #171717;
+}
+
+nav {
+    align-self: flex-end;
+    padding: 16px 24px;
+    text-shadow: 2px 1px 1px;
+}
+
+nav a {
+    color: #171717;
+    font-size: 1.25rem;
+    font-style: italic;
+    text-decoration: none;
+}
+
+
+header {
+    display: flex;
+    flex: 1;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 32px;
+    box-sizing: border-box;
+    padding: 32px clamp(24px, 5vw, 64px);
+    color: rgb(0, 0, 0);
+    text-shadow: 2px 2px 2px black;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    padding: 24px;
+}
+
+.hero {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.hero-title {
+    position: absolute;
+    z-index: 0;
+    top: 50%;
+    left: 50%;
+    width: max-content;
+    transform: translate(-50%, -50%) rotate(-3deg);
+    font-family: "Rejeki Barokah", sans-serif;
+    font-size: clamp(15rem, 23vw, 26rem);
+    line-height: 0.9;
+    letter-spacing: -0.04em;
+    color: #1c1b1b;
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    /* Positions it at the bottom of the viewport */
+    left: 0;
+    /* Aligns to the left edge */
+    width: 100%;
+    /* Ensures it spans the full width */
+    height: 50px;
+    /* Define a fixed height */
+    /* Add padding to the body or main content to prevent text from being hidden behind the fixed footer */
+    margin-bottom: 50px;
+    text-shadow: 20px;
+    color: black;
+    margin: auto;
+    text-align: center;
+}
+
+h3 {
+    padding-top: 30px;
+    text-shadow: 2px 2px 2px;
+    color: black;
+}
+
+img {
+    width: min(300px, 30vw);
+    height: auto;
+}
+
+.hero img {
+    position: relative;
+    z-index: 1;
+    width: min(78vw, 850px);
+    max-height: calc(100vh - 100px);
+    object-fit: contain;
+}
+
+
+/*
+SPECIAL TEXT CLASSES
+*/
+.primal-text {
+    color: grey;
+    font-family: 'primal';
+    text-shadow: 10px 2px 20px;
+    font-size: 50px;
+    font-weight: bold;
+}
